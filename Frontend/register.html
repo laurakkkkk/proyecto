@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registrarse - Plataforma de Reseñas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="auth-container">
+    <div class="auth-card">
+      <h1>📝 Crear Cuenta</h1>
+      <div id="register-alert"></div>
+      <form id="register-form">
+        <div class="form-group">
+          <label for="register-email">Correo electrónico</label>
+          <input type="email" id="register-email" placeholder="tu@email.com" required>
+        </div>
+        <div class="form-group">
+          <label for="register-password">Contraseña</label>
+          <input type="password" id="register-password" placeholder="Mínimo 6 caracteres" required minlength="6">
+        </div>
+        <div class="form-group">
+          <label for="register-password-confirm">Confirmar contraseña</label>
+          <input type="password" id="register-password-confirm" placeholder="Repite tu contraseña" required minlength="6">
+        </div>
+        <button type="submit" class="btn-primary">Crear cuenta</button>
+      </form>
+      <p class="auth-link">
+        ¿Ya tienes cuenta? <a href="login.html">Inicia sesión aquí</a>
+      </p>
+      <p class="auth-link">
+        <a href="index.html">← Volver al inicio</a>
+      </p>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+  <script>
+    document.getElementById('register-form').addEventListener('submit', handleRegister);
+  </script>
+</body>
+</html>
